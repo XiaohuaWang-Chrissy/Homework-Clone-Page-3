@@ -49,7 +49,8 @@ This is your page!
   <!-- Article Body: The main story text with proper typography -->
   <ArticleBody>
     <p>
-      At the Craig Newmark Graduate School of Journalism at the City University of New York, change is in our DNA. That comes of being born in 2006, as the digital revolution was transforming our profession in ways none of us could have imagined.
+      这是一个中文占位符。中文测试文字，用于模拟实际排版效果。春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少。无论是在网页、手机App设计，还是印刷品中，这些文字可以帮助设计师快速预览文字的字型、排版以及行距、字距的效果。中文Lorem Ipsum生成器不仅支持单句，还能生成长篇幅的段落。
+
     </p>
 
     <p>
